@@ -7,12 +7,14 @@ on:
       - main
       - master
       - PART_1_and_2
+      - testes-regressao-duda
 
   pull_request:
     branches:
       - main
       - master
       - PART_1_and_2
+      - testes-regressao-duda
 
 jobs:
   tests:
@@ -41,3 +43,8 @@ jobs:
       - name: Executar testes de integração
         working-directory: server
         run: npm run test:integration
+
+      - name: Executar testes de regressão
+        working-directory: server
+        run: npm run test:regression
+
