@@ -129,5 +129,5 @@ server/
 
 ## 7. Equipe
 Evelyn Karina
-Eduarda
+Maria Eduarda
 Gabriel Martins
